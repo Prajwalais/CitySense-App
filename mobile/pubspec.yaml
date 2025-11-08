@@ -1,0 +1,18 @@
+name: citysense_mobile
+description: CitySense mobile app
+publish_to: 'none'
+version: 0.0.1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^4.0.0
+  latlong2: ^0.8.1
+  image_picker: ^0.8.6
+  http: ^0.13.5
+
+flutter:
+  uses-material-design: true
